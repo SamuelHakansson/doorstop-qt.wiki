@@ -1,0 +1,1 @@
+1. When opening the application, you are forced to select the working directory of your three doorstop folders. These folders has to contain the name of the data you are working with, currently this is requirements, tests, and products.
