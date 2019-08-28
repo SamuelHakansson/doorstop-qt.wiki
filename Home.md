@@ -1,11 +1,9 @@
-Welcome to the doorstop-qt wiki!
+Introduction:
 
+Doorstop is a requirement management tool where you create documents by linking items (e.g. sections).
 
+doorstop-qt is a graphical user interface built upon Doorstop with additional features to make it easier to handle and overview the structure.
 
-My contributions:
+The program concerns documentation of three different categories: requirements, tests, and products. Each of these categories has its own view and each item can be linked between each other.
 
-* Drag and drop reordering of documents.
-* Attributes such as Active and Derived available as checkboxes for each document.
-* Publish button
-* Reorder, rename and remove categories
-* New icons
+This software was developed at Lab.gruppen.
