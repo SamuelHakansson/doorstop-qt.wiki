@@ -9,7 +9,7 @@
 * Changes in the treeview of items are stored in a stack, i.e. moving, deletion, and creation of items.
 * Add external references to an item.
 * Review the links within its own database.
-* Publish the collection of documents from each views/database.
+* Publish the collection of documents from each view/database.
 * Publish test for a product. This takes all the linked tests for the product, exchanges the input variables (words) in the text, matches it to variables and exchanges it to the selected value. It also takes the expected results for the test (specifically for that product) and sets it last in the text for the item.
 * Show/Hide each view.
 * The working folders and the showing/hiding is stored in a text file next to the .exe so that one only must initialize once. Changes made during runtime are stored as well.
