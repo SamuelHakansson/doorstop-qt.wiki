@@ -50,7 +50,7 @@
 
 * **Publish**
     
-  * **Publish locally**: Clicking publish locally will publish all documents in the view of the button. These .html documents will be stored in the folder of the doorstop data in the folder **/publish**
+  * **Publish locally**: Clicking publish locally will publish all documents in the view of the button. These .html documents will be stored in the folder of the doorstop data in the folder **/publish**.
   
   * **Publish linked test for product**: This button will take all the **linked tests** of the selected **product** item, exchange all the **Input variable** Names of the product item to the Value. After the text of the **Test** it will add the text of **Expected results of [item _uid_]**. These tests will be stored under the test folder with the name: tests-for-[uid of product item].
     
