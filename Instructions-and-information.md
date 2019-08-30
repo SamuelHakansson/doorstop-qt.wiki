@@ -43,7 +43,10 @@
 * When clicking (or in some cases double-clicking) a field or clicking the **Edit** button, you start get into edit mode for the item. When you type in new information into any of the fields, you will be able to click the **Preview** button, **Save** button or **Revert** button. The changes are made are saved in cache, which means that if you go to another item and then go back, you will be able to start where you left off.
 
 * To the right you will find the linking view, in this view, you are able to link items to other items both within its own doorstop database and to the other two databases.
+
     * The top linking view refers to linking within its own database, here you add a **parent link**, so it matters in which item you are when linking. These links will appear below the text in the published document.
+    
+    * The two link views below link items between the databases.
 
 * **Publish**
     
