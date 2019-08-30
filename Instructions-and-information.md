@@ -38,7 +38,7 @@
     
     * **Expected results in Tests**: Here, the idea is the same as for Input variables in Tests, i.e. it's used as a default for the product items. When a test and product is linked, the **Expected results** for that test will be available in the "Expected results" of the product item when clicking on the name (uid) of the test item in the **Link test** view.
     
-    * **Expected results in Products**: 
+    * **Expected results in Products**: The text here will be added at the end of the text of the test item it is linked to in the published .html when **Publish linked test for product** is used.
 
 * When clicking (or in some cases double-clicking) a field or clicking the **Edit** button, you start get into edit mode for the item. When you type in new information into any of the fields, you will be able to click the **Preview** button, **Save** button or **Revert** button. The changes are made are saved in cache, which means that if you go to another item and then go back, you will be able to start where you left off.
 
@@ -49,7 +49,7 @@
     
   * **Publish locally**: Clicking publish locally will publish all documents in the view of the button. These .html documents will be stored in the folder of the doorstop data in the folder **/publish**
   
-  * **Publish linked test for product**: This button will take all the **linked tests** of the selected **product** item, exchange all the **Input variable** Names of the product item to the Value. After the text of the **Test** it will add the text of **Expected results of [item _uid_]**.
+  * **Publish linked test for product**: This button will take all the **linked tests** of the selected **product** item, exchange all the **Input variable** Names of the product item to the Value. After the text of the **Test** it will add the text of **Expected results of [item _uid_]**. These tests will be stored under the test folder with the name: tests-for-[uid of product item].
     
 * On the top left you can choose to **Show/Hide views**. These settings are then stored so that the next time you open the program, you will open the same views.
 
