@@ -1,3 +1,5 @@
+![doorstop-qt logo](https://github.com/SamuelHakansson/doorstop-qt/blob/master/doorstopqt/doorstop-logo/ds-logo-new.png)
+
 Introduction:
 
 Doorstop is a requirement management tool where you create documents by linking items (e.g. sections).
