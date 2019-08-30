@@ -30,9 +30,9 @@
   
   * **Input variables**: two columns of text entries. The left being the name variable and the right being the value. Input variables are used to alter the Description of tests when "Publish linked test for product" is used.
     
-    * **Input variables in Tests**: The variables entered in this field is the default variables for all the products that will link to it. When a product item is linked to a test item, it will fetch the variables and add it to the product item. When a variable is added to a test item, that variable will be added to all linked product items.
+    * **Input variables in Tests**: The variables entered in this field are the default variables for all the products that will link to it. When a product item is linked to a test item, it will fetch the variables and add it to the product item. When a variable is added to a test item, that variable will be added to all linked product items.
     
-    * **Input variables in Products**: All occurences of the Name of the variable in the description of the test items will be changed to the Value of the variable.
+    * **Input variables in Products**: All occurences of the Name of the variable in the description of the test items will be changed to the Value of the variable. The test items here are the ones linked to the product item.
   
   * **Expected results**: a markdown text field just as Descripton.
     
