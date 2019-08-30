@@ -58,7 +58,7 @@
 
 * Clicking on **Store view** on the top left will store the positions of all the "splitters" i.e. it will store the width and height of all the movable rectangles in the application. This is stored using QSettings and the location is HKEY in Windows.
 
-* The button **Select working folder** will open a dialog 
+* The button **Select working folder** will open a dialog where you select a folder containing three folders, just as when the application is initialized. 
 
 * The appearance of the application can be changed by the **Change theme** button. Choose between **Dark theme** (black and orange) and **White theme**.
 
