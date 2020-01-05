@@ -22,5 +22,5 @@
 Potential future features
 * Get git add to work in doorstop for all databases (might have to be fixed in doorstop backend).
 * Be able to group products and set input variables and expected results for these groups.
-* Fix so that an buttons are moved when parts are hidden.
+* Fix so that buttons are moved when parts are hidden.
 
